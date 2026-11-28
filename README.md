@@ -4,6 +4,10 @@ Panth Core (`Panth_Core`) is the shared base module for the Panth extensions for
 
 The module makes no outbound network requests.
 
+Product page: [kishansavaliya.com/magento-2-core.html](https://kishansavaliya.com/magento-2-core.html)
+
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 - Admin configuration tab "Panth Extensions" (tab id `panth`) that every Panth module places its configuration section in, plus its own "Core Settings" section.
