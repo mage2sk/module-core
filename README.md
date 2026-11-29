@@ -28,14 +28,14 @@ Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed 
 |---|---|
 | Magento Open Source | 2.4.4 to 2.4.8 |
 | Adobe Commerce | 2.4.4 to 2.4.8 |
-| PHP | 8.1, 8.2, 8.3, 8.4 |
+| PHP | 8.1, 8.2, 8.3, 8.4, 8.5 |
 
 Composer constraints: `magento/framework ^103.0`, `magento/module-backend ^102.0`, `magento/module-checkout ^100.4`, `magento/module-config ^101.2`, `magento/module-csp ^100.4`, `magento/module-store ^101.1`, `magento/module-theme ^101.1`.
 
 ## Requirements
 
 - Magento Open Source or Adobe Commerce 2.4.4 to 2.4.8
-- PHP 8.1 to 8.4
+- PHP 8.1 to 8.5
 - Composer 2
 
 Hyva is optional. The `heroIcon` view model registration and the child theme checks are aimed at Hyva stores; the other features work on Luma as well.
